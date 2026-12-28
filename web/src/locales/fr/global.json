@@ -1,0 +1,125 @@
+{
+  "home": {
+    "Find": "Trouvez ici la voiture qu’il vous faut",
+    "See": "Découvrez",
+    "Popular": "nos services",
+    "FindCar": "Chercher",
+    "Hot": "Les bonnes affaires",
+    "Come": "Les plus demandées"
+  },
+  "header": {
+    "Home": "Accueil",
+    "Cars": "Voitures"
+  },
+  "footer": {
+    "Content": "Chez 2G0 Cars, la sécurité passe d’abord : paiements sûrs, suivi en temps réel et assistance jour et nuit."
+  },
+  "aboutSection": {
+    "About": "À propos",
+    "Title": "Bienvenue chez 2G0, location de voitures",
+    "Description": "Votre trajet compte pour nous. Nous proposons des voitures adaptées à vos besoins, au meilleur prix, et une application simple pour les réserver.",
+    "Exceptional": "Un service soigné",
+    "UserFriendly": "Une réservation facile",
+    "Diverse": "Un large choix de voitures",
+    "Transparently": "Des prix clairs"
+  },
+  "colors": {
+    "white": "Blanc",
+    "black": "Noir",
+    "grey": "Gris",
+    "blue": "Bleu",
+    "red": "Rouge"
+  },
+  "spec": {
+    "hatchback": "Compacte",
+    "suv": "SUV",
+    "automatic": "Automatique",
+    "manual": "Manuelle",
+    "petrol": "Essence",
+    "diesel": "Diesel",
+    "hybrid": "Hybride",
+    "saloon": "Berline"
+  },
+  "services": {
+    "3": {
+      "t": "Kilométrage illimité",
+      "d": "Roulez autant que vous voulez : le prix ne change pas avec les kilomètres."
+    },
+    "4": {
+      "t": "Réservation rapide",
+      "d": "Choisissez vos dates, choisissez une voiture, et elle est à vous en trois étapes."
+    },
+    "5": {
+      "t": "Assistance jour et nuit",
+      "d": "De nombreux points de départ, et quelqu’un à appeler à toute heure."
+    }
+  },
+  "app": {
+    "day": "jour",
+    "details": "Détails",
+    "rent": "Louer",
+    "brands": "Marques",
+    "models": "Modèles",
+    "start": "Date de début",
+    "end": "Date de fin",
+    "needStart": "Choisissez une date de début",
+    "needEnd": "Choisissez une date de fin",
+    "rentable": "Voitures disponibles",
+    "sort": "Trier",
+    "choose": "Choisir",
+    "low": "Les moins chères d’abord",
+    "high": "Les plus chères d’abord",
+    "carDetails": "La voiture",
+    "brand": "Marque",
+    "model": "Modèle",
+    "color": "Couleur",
+    "reservation": "Réservation",
+    "plate": "Plaque",
+    "payment": "Paiement",
+    "payPick": "Par carte, au départ",
+    "payReturn": "Par carte, au retour",
+    "rentNow": "Louer",
+    "done": "C’est fait",
+    "doneText": "La voiture est réservée à votre nom.",
+    "rentalDetails": "La location",
+    "daily": "Prix par jour",
+    "total": "Total",
+    "guest": "Invité",
+    "made": "Réalisé par Nursel Demirkıran, Melisa Selin Welfringer, Adem Furkan Kavuş et Enes Yetgin, 2024",
+    "order": "La fin est avant le début.",
+    "past": "Ce jour est déjà passé.",
+    "taken": "Cette voiture est prise à ces dates.",
+    "mock": "Maquette",
+    "mockText": "Les voitures, les prix et les réservations sont des exemples, et rien n’est envoyé.",
+    "back": "Retour au projet",
+    "colors": "Couleurs",
+    "spec": "Type",
+    "noMatch": "Aucune voiture ne correspond à ces filtres.",
+    "noneFree": "Aucune voiture libre à ces dates.",
+    "myRentals": "Mes locations",
+    "noRentals": "Aucune location pour l’instant.",
+    "cancel": "Annuler",
+    "cancelled": "Annulée",
+    "tooLate": "Il est trop tard pour annuler cette location.",
+    "days": "Jours",
+    "doneMockup": "La voiture est à vous. Ceci est une maquette : rien n’a été réservé.",
+    "signIn": "Se connecter",
+    "signOut": "Se déconnecter",
+    "signInToRent": "Se connecter pour louer",
+    "signInFirst": "Connectez-vous d’abord.",
+    "register": "Créer un compte",
+    "noAccount": "Je n’ai pas encore de compte",
+    "haveAccount": "J’ai déjà un compte",
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "birthDate": "Date de naissance",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "required": "À remplir",
+    "badEmail": "Ce n’est pas une adresse e-mail",
+    "shortPassword": "8 caractères au minimum",
+    "adult": "Il faut avoir 18 ans ou plus",
+    "emailTaken": "Un compte existe déjà avec cet e-mail.",
+    "noAnswer": "Le serveur ne répond pas. Réessayez."
+  }
+}

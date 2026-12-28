@@ -8,8 +8,11 @@ permissions:
   contents: read
 
 jobs:
-  test:
+  api:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: api
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-java@v5
@@ -19,11 +22,16 @@ jobs:
           cache: maven
       - run: ./mvnw -B --no-transfer-progress verify
 
-  docker:
+  together:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - name: Start the API with made-up secrets
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Start everything with made-up secrets
         run: |
           {
             echo "DB_PASSWORD=$(openssl rand -hex 16)"
@@ -33,7 +41,14 @@ jobs:
             echo "SPRING_PROFILES_ACTIVE=demo"
           } > .env
           docker compose up --build --detach
-          timeout 90 bash -c 'until curl -sf localhost:8081/api/cars > /dev/null; do sleep 2; done'
-      - run: ./try-it.sh
+          timeout 90 bash -c 'until curl -sf localhost:8080/api/cars > /dev/null; do sleep 2; done'
+      - name: Book from the command line
+        run: ./try-it.sh http://localhost:8080
+      - name: Book in a real browser
+        working-directory: web
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+          npm run e2e
       - if: failure()
         run: docker compose logs

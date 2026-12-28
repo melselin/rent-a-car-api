@@ -1,0 +1,29 @@
+/* what the mockup adds, and small repairs for narrow screens */
+.ribbon{position:sticky;top:0;z-index:100;margin:0;padding:10px 16px;background:#f9a826;color:#1a1300;font-size:1rem;line-height:1.4;text-align:center}
+.ribbon b{margin-right:6px}.ribbon a{color:inherit;font-weight:700;text-decoration:underline;white-space:nowrap;margin-left:6px}
+:focus-visible{outline:3px solid #f9a826;outline-offset:2px}
+.header__top__right{font-size:.95rem}.menu-btn{border:0;background:none;color:inherit;font-size:1.6rem;line-height:1;padding:6px}
+.dropdown-button,.dropdown-button:hover{background:transparent!important;border:0!important;color:#fff!important}
+.header .dropdown-menu,.header .dropdown-menu.show{width:auto!important;min-width:90px!important;height:auto!important;margin:0!important;left:auto!important;border:1px solid #c9cfe8!important;background:#fff!important;opacity:1!important;box-shadow:0 8px 24px #000d6b33!important;overflow:hidden}
+.booking__form label{display:block;color:#fff;font-weight:600;margin-bottom:4px}
+.booking__form input{padding:8px 10px;border:0;border-radius:5px;color:#000d6b;background:#fff;min-width:170px}
+.height-60px.booking__form{height:auto;min-height:84px}.booking__form .text-danger{display:block;color:#ffd9a0!important}
+.section__description{color:#566473}.section__subtitle{color:#9a5b00}
+.filter-button-group button.clicked{color:#1a1300}
+.car-filters{height:fit-content}
+.car-image-card .car-image{width:100%;transform:none}.car-image-card .car-image:hover{transform:scale(1.03)}
+.about__section-item{flex-wrap:wrap}
+.payment__info{margin-right:0!important}
+.order-complete-container{margin:0 auto 60px;max-width:1240px}.order-information-card{gap:24px;align-items:center;flex-wrap:wrap}.order-information-card .car-image-card{flex:1 1 260px;min-width:0}
+.car-details-card,.rental-details-card{width:auto!important;flex:1 1 300px;max-width:100%}
+.car-details-card-row,.rental-details-card-row{gap:14px}
+@media(max-width:991px){.hero__slider-section{margin-bottom:0}.hero__form{position:static;background:#000d6b;padding:10px 0 24px}.about__section{margin-top:0!important}.find__cars-left{padding:24px 10px 0}.form{padding:16px 10px}.reservation-page-container{margin-top:0;padding:24px 18px}.reservation-page-container .mt-3[style]{flex-wrap:wrap;gap:12px 20px!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.find__cars-left h1{font-weight:600;font-size:2.8rem;color:#ddd}
+.car__item-btn{display:block;text-align:center;color:#fff;font-weight:500;padding:12px 8px}.car__item-btn:hover{color:#fff}
+.car__item-btn.car__btn-details,.car__item-btn.car__btn-details-full-size,.car__item-btn.car__btn-details:hover,.car__item-btn.car__btn-details-full-size:hover{color:#1a1300;height:auto}
+.reservation-facts{list-style:none;padding:0;color:#566473}.reservation-facts li{padding:5px 0}.reservation-facts i{color:#f9a826;margin-right:8px}
+.text-link{color:#000d6b;font-weight:600;text-decoration:underline}
+.header__top__right a{color:#fff}.footer__logo span{font-size:1.6rem;font-weight:600;color:#fff}
+.booking__form{max-width:200px}.form .form__group{padding-top:28px}
+@media(max-width:991px){.find__cars-left h1{font-size:1.6rem}}

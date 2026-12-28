@@ -12,7 +12,7 @@ services:
       retries: 30
 
   api:
-    build: .
+    build: api
     depends_on:
       database:
         condition: service_healthy
@@ -25,6 +25,13 @@ services:
       SPRING_PROFILES_ACTIVE: ${SPRING_PROFILES_ACTIVE:-}
     ports:
       - "8081:8081"
+
+  web:
+    build: web
+    depends_on:
+      - api
+    ports:
+      - "8080:80"
 
 volumes:
   data:
