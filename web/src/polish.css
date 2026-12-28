@@ -27,3 +27,5 @@
 .header__top__right a{color:#fff}.footer__logo span{font-size:1.6rem;font-weight:600;color:#fff}
 .booking__form{max-width:200px}.form .form__group{padding-top:28px}
 @media(max-width:991px){.find__cars-left h1{font-size:1.6rem}}
+/* on a phone too: the logo, the account and the language, and the title of the form on its own colour */
+@media(max-width:991px){.header__top{display:block!important;padding:10px 0}.header .logo{height:auto;max-width:130px}.find__cars-left{background:none!important}.form .form__group{width:100%;padding-top:8px}.booking__form{max-width:none}}
